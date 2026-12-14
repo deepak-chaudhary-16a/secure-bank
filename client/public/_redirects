@@ -1,0 +1,2 @@
+/api/*  https://secure-bank-p9bo.onrender.com/api/:splat  200
+/*  /index.html  200
